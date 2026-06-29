@@ -1,0 +1,25 @@
+body {
+    text-align: center;
+    background-color: rgba(160, 223, 213, 0.429);
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+h1 {
+    text-decoration: underline;
+    text-decoration-style: wavy;  
+}
+
+button {
+    font-size: 20px;
+}
+
+label {
+    font-size: 20px;
+}
+
+#svar {
+    font-size: 20px;
+}
